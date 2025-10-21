@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/card_background_dashboard">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Ícone da cripto -->
+        <ImageView
+            android:id="@+id/image_crypto_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="Ícone da cripto"
+            android:src="@android:drawable/ic_menu_info_details"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Símbolo da cripto -->
+        <TextView
+            android:id="@+id/text_crypto_symbol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:textColor="@color/card_text_primary_dashboard"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/image_crypto_icon"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="BTC" />
+
+        <!-- Nome da cripto -->
+        <TextView
+            android:id="@+id/text_crypto_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/card_text_secondary_dashboard"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/image_crypto_icon"
+            app:layout_constraintTop_toBottomOf="@+id/text_crypto_symbol"
+            tools:text="Bitcoin" />
+
+        <!-- Preço -->
+        <TextView
+            android:id="@+id/text_crypto_price"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/card_text_primary_dashboard"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="US$ 28,137" />
+
+        <!-- Variação percentual -->
+        <TextView
+            android:id="@+id/text_price_change"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@android:color/holo_red_dark"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/text_crypto_price"
+            app:layout_constraintTop_toBottomOf="@+id/text_crypto_price"
+            tools:text="↘ -1.16%" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
